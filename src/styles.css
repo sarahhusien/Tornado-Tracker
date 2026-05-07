@@ -1,0 +1,247 @@
+:root {
+  font-family: "Trebuchet MS", "Avenir Next", sans-serif;
+  color: #111827;
+  background: #7da8e8;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #7da8e8;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 14px;
+  background: #d7e6ff;
+  border-right: 2px solid #4e73aa;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #233e75;
+}
+
+.control-title h1 {
+  margin: 0;
+  line-height: 1.1;
+  font-size: 1.75rem;
+}
+
+.hero-text {
+  margin: 10px 0 0;
+  color: #334155;
+  font-size: 0.96rem;
+}
+
+.control-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 2px solid #334155;
+  background: #eef4ff;
+}
+
+select,
+input[type="number"] {
+  width: 100%;
+  border: 1px solid #6b7280;
+  border-radius: 0;
+  padding: 9px 10px;
+  font: inherit;
+  background: #ffffff;
+  color: #111827;
+}
+
+select:focus,
+input[type="number"]:focus {
+  outline: 2px solid rgba(37, 99, 235, 0.25);
+  border-color: #1d4ed8;
+}
+
+.rating-list {
+  display: grid;
+  gap: 6px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.94rem;
+}
+
+.checkbox-row input {
+  width: 16px;
+  height: 16px;
+}
+
+.rating-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  border: 1px solid rgba(17, 24, 39, 0.35);
+}
+
+.year-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.year-grid label span,
+.table-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.map-section {
+  padding: 0;
+}
+
+.map-card {
+  position: relative;
+  height: 100vh;
+}
+
+.leaflet-map {
+  width: 100%;
+  height: 100%;
+  background: #7da8e8;
+}
+
+.leaflet-container {
+  background: #7da8e8;
+}
+
+.table-block {
+  padding: 12px;
+  border-bottom: 2px solid #334155;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.table-block:last-child {
+  border-bottom: none;
+}
+
+.table-heading {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1e3a8a;
+}
+
+.compact-row {
+  padding: 3px 0;
+}
+
+.table-summary {
+  display: grid;
+  gap: 4px;
+}
+
+.table-value {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.small-value {
+  font-size: 0.9rem;
+}
+
+.error-block {
+  color: #991b1b;
+  font-size: 0.9rem;
+  font-weight: 700;
+  background: #fee2e2;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.7) !important;
+  font-size: 0.7rem;
+}
+
+.map-loading {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 500;
+  padding: 10px 14px;
+  border: 2px solid #334155;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.popup-content h3 {
+  margin: 0 0 10px;
+  color: #0f172a;
+}
+
+.popup-content p {
+  margin: 4px 0;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 980px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 2px solid #4e73aa;
+  }
+
+  .map-card {
+    height: 72vh;
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar,
+  .map-section {
+    padding: 0;
+  }
+
+  .sidebar {
+    padding: 14px;
+  }
+
+  .year-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-card {
+    height: 68vh;
+  }
+}
